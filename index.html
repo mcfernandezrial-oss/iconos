@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf3ed">
+  <meta name="referrer" content="no-referrer">
+  <title>Mis finanzas</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icono-192.png">
+  <style>
+    :root{font:16px/1.5 system-ui,sans-serif;color:#181c1a;background:#faf9f6}
+    *{box-sizing:border-box}main{max-width:28rem;margin:10vh auto 0;padding:1.25rem}
+    section{background:#fff;border-radius:22px;padding:1.4rem}
+    img{display:block;width:4.5rem;height:4.5rem;border-radius:50%}
+    h1{margin:.65rem 0 0}p{margin:.4rem 0 1rem}
+    label{display:block;font-weight:650}input{width:100%;margin:.35rem 0 .75rem;padding:.65rem;border:1px solid #8e9d94;border-radius:9px;font:inherit}
+    button,a{display:inline-block;margin:.3rem .25rem .3rem 0;border:0;border-radius:9px;background:#d5e7df;color:inherit;padding:.65rem .85rem;font:inherit;font-weight:700;cursor:pointer}
+    a{text-decoration:none}a:hover{text-decoration:underline}
+    #error{color:#8f241d;margin:.2rem 0}
+    [hidden]{display:none}
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <img src="./icono-192.png" alt="">
+      <h1>Mis finanzas</h1>
+      <p>Acceso a tu aplicación privada.</p>
+      <form id="configuracion">
+        <label for="direccion">Enlace de tu app de Google</label>
+        <input id="direccion" type="url" autocomplete="off" spellcheck="false" required>
+        <button type="submit">Guardar enlace</button>
+      </form>
+      <div id="acciones" hidden>
+        <a id="abrir" target="_blank" rel="noopener noreferrer">Abrir Mis finanzas</a>
+        <button id="editar" type="button">Cambiar enlace</button>
+      </div>
+      <p id="error" role="status"></p>
+      <button id="instalar" type="button" hidden>Instalar en este teléfono</button>
+    </section>
+  </main>
+  <script src="./inicio.js" defer></script>
+</body>
+</html>
